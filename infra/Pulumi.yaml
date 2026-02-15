@@ -1,0 +1,5 @@
+name: data-lake-infra
+runtime: nodejs
+description: AWS Data Lake with S3, Glue, and Athena
+config:
+  pulumi:disable-default-secret-encryption: "true"

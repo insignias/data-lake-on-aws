@@ -1,0 +1,11 @@
+node_modules/
+*.pyc
+__pycache__/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.DS_Store
+.pulumi/
+Pulumi.*.yaml
